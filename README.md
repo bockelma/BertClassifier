@@ -1,16 +1,3 @@
-# Tesar_Chennampalli_Bockelmann_8
-
-Name:  Leonard Tesar  
-Matriculation number: 4434355
-
-Name: Bhanu Prakash Reddy Chennampalli  
-Matriculation number: 6370655
-
-Name: Niklas Bockelmann  
-Matriculation number: 4121534
-
-
-
 ## Summary of the project
 
 Develop a model for text classification by fine-tuning a foundation model
